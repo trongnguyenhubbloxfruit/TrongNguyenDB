@@ -86,7 +86,7 @@ if not game.CoreGui:FindFirstChild("XScreen") then
 
     XToggle.MouseButton1Click:Connect(function()
 
-        setclipboard("https://discord.gg/MTXyASwnUt")
+        setclipboard("https://discord.gg/XYgjNJazJ6")
 
     end)
 
